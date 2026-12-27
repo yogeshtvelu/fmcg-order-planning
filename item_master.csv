@@ -1,0 +1,31 @@
+SKU,Product,Category,Supplier_ID,Unit_Cost_INR,MOQ,Case_Size
+SKU001,Rice 5kg,Staples,S01,190,100,24
+SKU002,Wheat Flour 5kg,Staples,S01,49,100,48
+SKU003,Sugar 1kg,Staples,S01,73,200,48
+SKU004,Salt 1kg,Staples,S01,54,300,12
+SKU005,Toor Dal 1kg,Staples,S01,44,100,24
+SKU006,Sunflower Oil 1L,Staples,S01,239,100,12
+SKU007,Tea 500g,Beverages,S02,71,300,24
+SKU008,Coffee 100g,Beverages,S02,55,300,12
+SKU009,Orange Juice 1L,Beverages,S02,139,300,48
+SKU010,Cola 2L,Beverages,S02,56,300,48
+SKU011,Mango Drink 1L,Beverages,S02,228,100,12
+SKU012,Green Tea 25s,Beverages,S02,48,300,12
+SKU013,Detergent 1kg,Home Care,S03,173,200,12
+SKU014,Dishwash Gel 500ml,Home Care,S03,301,100,48
+SKU015,Floor Cleaner 1L,Home Care,S03,182,300,48
+SKU016,Toilet Cleaner 500ml,Home Care,S03,117,100,48
+SKU017,Scrub Pad 3s,Home Care,S03,317,300,12
+SKU018,Glass Cleaner 500ml,Home Care,S03,215,100,48
+SKU019,Shampoo 340ml,Personal Care,S04,57,300,12
+SKU020,Soap 4x100g,Personal Care,S04,130,200,48
+SKU021,Toothpaste 200g,Personal Care,S04,297,200,24
+SKU022,Face Wash 100ml,Personal Care,S04,263,300,24
+SKU023,Hair Oil 200ml,Personal Care,S04,210,200,12
+SKU024,Hand Wash 250ml,Personal Care,S04,117,300,12
+SKU025,Potato Chips 100g,Snacks,S05,66,300,24
+SKU026,Biscuits 300g,Snacks,S05,293,200,24
+SKU027,Namkeen 400g,Snacks,S05,254,200,48
+SKU028,Noodles 4pk,Snacks,S05,62,100,48
+SKU029,Chocolate 50g,Snacks,S05,239,100,24
+SKU030,Cookies 200g,Snacks,S05,102,200,24
